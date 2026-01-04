@@ -1,0 +1,3350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residential Lot Buying Guide 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 1%;
+            color: #333;
+        }
+
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 3% 1%;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .header p {
+            font-size: 0.75rem;
+            opacity: 0.9;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: #f8f9fa;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 1%;
+            border-radius: 8px;
+        }
+
+        .nav-tab {
+            flex: 1;
+            min-width: 80px;
+            padding: 2% 1%;
+            text-align: center;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: #666;
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+
+        .nav-tab.active {
+            color: #667eea;
+            border-bottom-color: #667eea;
+            background: white;
+        }
+
+        .content {
+            padding: 1%;
+        }
+
+        .section {
+            display: none;
+            animation: fadeIn 0.4s;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            padding: 3%;
+            margin-bottom: 2%;
+            border-left: 4px solid #667eea;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            font-size: 0.9rem;
+            color: #2c3e50;
+            margin-bottom: 2%;
+            display: flex;
+            align-items: center;
+        }
+
+        .card-icon {
+            width: 24px;
+            height: 24px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 2%;
+            font-size: 0.7rem;
+            color: white;
+        }
+
+        .card p, .card li {
+            font-size: 0.75rem;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 1%;
+        }
+
+        .card ul {
+            margin-left: 4%;
+            margin-top: 2%;
+        }
+
+        .card li {
+            margin-bottom: 1.5%;
+        }
+
+        .price-range {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2%;
+            margin-top: 2%;
+        }
+
+        .price-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3%;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .price-card h4 {
+            font-size: 0.7rem;
+            opacity: 0.9;
+            margin-bottom: 1%;
+        }
+
+        .price-card .price {
+            font-size: 1rem;
+            font-weight: 700;
+        }
+
+        .checklist {
+            background: #f8f9fa;
+            padding: 3%;
+            border-radius: 8px;
+            margin-top: 2%;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2%;
+            padding: 2%;
+            background: white;
+            border-radius: 6px;
+        }
+
+        .checkbox {
+            width: 18px;
+            height: 18px;
+            border: 2px solid #667eea;
+            border-radius: 4px;
+            margin-right: 2%;
+            flex-shrink: 0;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .checkbox.checked {
+            background: #667eea;
+        }
+
+        .checkbox.checked::after {
+            content: '✓';
+            position: absolute;
+            color: white;
+            font-size: 0.7rem;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 5%;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-bottom: 4%;
+            border-left: 2px solid #e0e0e0;
+            padding-left: 4%;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 0;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #667eea;
+            border: 2px solid white;
+            box-shadow: 0 0 0 2px #667eea;
+        }
+
+        .timeline-item:last-child {
+            border-left: none;
+        }
+
+        .timeline-item h4 {
+            font-size: 0.8rem;
+            color: #2c3e50;
+            margin-bottom: 1%;
+        }
+
+        .timeline-item p {
+            font-size: 0.7rem;
+            color: #666;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 3%;
+            border-radius: 6px;
+            margin-top: 2%;
+        }
+
+        .warning-box h4 {
+            color: #856404;
+            font-size: 0.8rem;
+            margin-bottom: 1%;
+        }
+
+        .warning-box p {
+            color: #856404;
+            font-size: 0.7rem;
+        }
+
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 3% 1%;
+            font-size: 0.65rem;
+            margin-top: 2%;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 3%;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 2%;
+            transition: transform 0.2s;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .lot-showcase {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2%;
+            margin-top: 2%;
+        }
+
+        .lot-type {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 3%;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .lot-type h4 {
+            font-size: 0.75rem;
+            color: #2c3e50;
+            margin-bottom: 1%;
+        }
+
+        .lot-type p {
+            font-size: 0.65rem;
+            color: #666;
+        }
+
+        .calculator-input {
+            width: 100%;
+            padding: 3%;
+            margin: 2% 0;
+            border: 2px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            transition: border-color 0.3s;
+        }
+
+        .calculator-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .calculator-label {
+            font-size: 0.75rem;
+            color: #2c3e50;
+            font-weight: 600;
+            margin-top: 2%;
+            display: block;
+        }
+
+        .calculator-result {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 4%;
+            border-radius: 8px;
+            margin-top: 3%;
+            text-align: center;
+        }
+
+        .calculator-result h4 {
+            font-size: 0.8rem;
+            opacity: 0.9;
+            margin-bottom: 1%;
+        }
+
+        .calculator-result .amount {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 2% 0;
+        }
+
+        .calculator-result p {
+            font-size: 0.7rem;
+            opacity: 0.9;
+        }
+
+        .breakdown-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 2% 3%;
+            background: #f8f9fa;
+            margin: 1% 0;
+            border-radius: 6px;
+            font-size: 0.75rem;
+        }
+
+        .breakdown-item strong {
+            color: #2c3e50;
+        }
+
+        .breakdown-total {
+            background: #2c3e50;
+            color: white;
+            font-weight: 700;
+        }
+
+        .property-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 3%;
+            margin-bottom: 3%;
+            position: relative;
+        }
+
+        .property-card.selected {
+            border-color: #667eea;
+            background: #f8f9ff;
+        }
+
+        .property-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2%;
+        }
+
+        .property-header h4 {
+            font-size: 0.85rem;
+            color: #2c3e50;
+        }
+
+        .delete-btn {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 1.5% 3%;
+            border-radius: 4px;
+            font-size: 0.65rem;
+            cursor: pointer;
+        }
+
+        .property-detail {
+            font-size: 0.7rem;
+            color: #666;
+            margin: 1% 0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .property-detail strong {
+            color: #2c3e50;
+        }
+
+        .add-property-btn {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 3%;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            margin-bottom: 3%;
+        }
+
+        .compare-table {
+            overflow-x: auto;
+            margin-top: 2%;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.7rem;
+        }
+
+        th {
+            background: #2c3e50;
+            color: white;
+            padding: 2%;
+            text-align: left;
+            font-size: 0.7rem;
+        }
+
+        td {
+            padding: 2%;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .winner {
+            background: #d4edda;
+            font-weight: 600;
+        }
+
+        .input-group {
+            background: #f8f9fa;
+            padding: 3%;
+            border-radius: 8px;
+            margin-bottom: 3%;
+        }
+
+        .select-input {
+            width: 100%;
+            padding: 3%;
+            margin: 2% 0;
+            border: 2px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            background: white;
+        }
+
+        .cost-breakdown {
+            background: white;
+            border-radius: 8px;
+            padding: 3%;
+            margin-top: 3%;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 1000;
+            padding: 5%;
+            overflow-y: auto;
+        }
+
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 12px;
+            padding: 5%;
+            max-width: 500px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3%;
+        }
+
+        .modal-header h3 {
+            font-size: 1rem;
+            color: #2c3e50;
+        }
+
+        .close-modal {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 2% 4%;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            cursor: pointer;
+        }
+
+        .loan-comparison {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3%;
+            margin-top: 3%;
+        }
+
+        .loan-option {
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            border-radius: 8px;
+            padding: 4%;
+            border: 2px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .loan-option.best {
+            border-color: #28a745;
+            background: linear-gradient(135deg, #d4edda, #c3e6cb);
+        }
+
+        .loan-option h4 {
+            font-size: 0.85rem;
+            color: #2c3e50;
+            margin-bottom: 2%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .best-badge {
+            background: #28a745;
+            color: white;
+            padding: 1% 3%;
+            border-radius: 12px;
+            font-size: 0.6rem;
+            font-weight: 600;
+        }
+
+        .loan-detail {
+            font-size: 0.7rem;
+            margin: 2% 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .loan-detail .value {
+            font-weight: 700;
+            color: #2c3e50;
+            font-size: 0.8rem;
+        }
+
+        .monthly-payment {
+            background: white;
+            padding: 3%;
+            border-radius: 6px;
+            text-align: center;
+            margin: 2% 0;
+        }
+
+        .monthly-payment .amount {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        .monthly-payment .label {
+            font-size: 0.65rem;
+            color: #666;
+            margin-top: 1%;
+        }
+
+        .doc-item {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 3%;
+            margin-bottom: 2%;
+            transition: all 0.3s;
+        }
+
+        .doc-item.completed {
+            border-color: #28a745;
+            background: #f1f9f3;
+        }
+
+        .doc-item.expiring {
+            border-color: #ffc107;
+            background: #fff8e1;
+        }
+
+        .doc-item.expired {
+            border-color: #dc3545;
+            background: #ffe6e6;
+        }
+
+        .doc-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2%;
+        }
+
+        .doc-title {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #2c3e50;
+            flex: 1;
+        }
+
+        .doc-status {
+            padding: 1% 3%;
+            border-radius: 12px;
+            font-size: 0.6rem;
+            font-weight: 600;
+            margin-left: 2%;
+        }
+
+        .status-pending {
+            background: #e0e0e0;
+            color: #666;
+        }
+
+        .status-completed {
+            background: #28a745;
+            color: white;
+        }
+
+        .status-expiring {
+            background: #ffc107;
+            color: #856404;
+        }
+
+        .status-expired {
+            background: #dc3545;
+            color: white;
+        }
+
+        .doc-info {
+            font-size: 0.7rem;
+            color: #666;
+            margin: 1% 0;
+        }
+
+        .doc-actions {
+            display: flex;
+            gap: 2%;
+            margin-top: 2%;
+        }
+
+        .doc-btn {
+            flex: 1;
+            padding: 2%;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.7rem;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .doc-btn.complete {
+            background: #28a745;
+            color: white;
+        }
+
+        .doc-btn.date {
+            background: #667eea;
+            color: white;
+        }
+
+        .doc-btn.reset {
+            background: #dc3545;
+            color: white;
+        }
+
+        .progress-container {
+            background: #f8f9fa;
+            padding: 3%;
+            border-radius: 8px;
+            margin-bottom: 3%;
+        }
+
+        .progress-bar-container {
+            background: #e0e0e0;
+            height: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 2% 0;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            transition: width 0.5s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+
+        .progress-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2%;
+            margin-top: 2%;
+        }
+
+        .progress-stat {
+            text-align: center;
+            padding: 2%;
+            background: white;
+            border-radius: 6px;
+        }
+
+        .progress-stat .number {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+
+        .progress-stat .label {
+            font-size: 0.65rem;
+            color: #666;
+            margin-top: 1%;
+        }
+
+        .slider-container {
+            margin: 3% 0;
+        }
+
+        .slider-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.7rem;
+            color: #666;
+            margin-bottom: 1%;
+        }
+
+        .slider {
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: #e0e0e0;
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        .slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #667eea;
+            cursor: pointer;
+        }
+
+        .slider::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #667eea;
+            cursor: pointer;
+            border: none;
+        }
+
+        .timeline-planner {
+            background: white;
+            border-radius: 8px;
+            padding: 3%;
+            margin-bottom: 3%;
+        }
+
+        .phase-container {
+            margin-bottom: 4%;
+        }
+
+        .phase-header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 3%;
+            border-radius: 8px 8px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .phase-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .phase-duration {
+            font-size: 0.7rem;
+            opacity: 0.9;
+        }
+
+        .phase-content {
+            border: 2px solid #667eea;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            padding: 3%;
+        }
+
+        .milestone {
+            background: #f8f9fa;
+            padding: 3%;
+            margin: 2% 0;
+            border-radius: 6px;
+            border-left: 4px solid #e0e0e0;
+            transition: all 0.3s;
+        }
+
+        .milestone.completed {
+            border-left-color: #28a745;
+            background: #f1f9f3;
+        }
+
+        .milestone-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2%;
+        }
+
+        .milestone-name {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #2c3e50;
+            flex: 1;
+        }
+
+        .milestone-checkbox {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #667eea;
+            border-radius: 50%;
+            cursor: pointer;
+            position: relative;
+            flex-shrink: 0;
+            margin-left: 2%;
+        }
+
+        .milestone-checkbox.checked {
+            background: #28a745;
+            border-color: #28a745;
+        }
+
+        .milestone-checkbox.checked::after {
+            content: '✓';
+            position: absolute;
+            color: white;
+            font-size: 0.7rem;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-weight: 700;
+        }
+
+        .milestone-description {
+            font-size: 0.7rem;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .timeline-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2%;
+            margin-bottom: 3%;
+        }
+
+        .timeline-stat {
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            padding: 3%;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .timeline-stat .number {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+
+        .timeline-stat .label {
+            font-size: 0.7rem;
+            color: #666;
+            margin-top: 1%;
+        }
+
+        .glossary-search {
+            margin-bottom: 3%;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 3%;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            transition: border-color 0.3s;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .glossary-categories {
+            display: flex;
+            gap: 2%;
+            margin-bottom: 3%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .category-btn {
+            padding: 2% 4%;
+            background: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .category-btn.active {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .glossary-grid {
+            display: grid;
+            gap: 2%;
+        }
+
+        .glossary-term {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 3%;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .glossary-term:hover {
+            border-color: #667eea;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+        }
+
+        .term-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2%;
+        }
+
+        .term-name {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+
+        .term-category {
+            font-size: 0.65rem;
+            background: #667eea;
+            color: white;
+            padding: 1% 3%;
+            border-radius: 12px;
+        }
+
+        .term-definition {
+            font-size: 0.75rem;
+            color: #666;
+            line-height: 1.6;
+            display: none;
+        }
+
+        .term-definition.show {
+            display: block;
+            margin-top: 2%;
+            padding-top: 2%;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .term-tagalog {
+            font-size: 0.7rem;
+            color: #667eea;
+            font-style: italic;
+            margin-top: 1%;
+        }
+
+        .expand-icon {
+            font-size: 0.7rem;
+            color: #667eea;
+            transition: transform 0.3s;
+        }
+
+        .expand-icon.rotated {
+            transform: rotate(180deg);
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 5%;
+            color: #999;
+            font-size: 0.75rem;
+        }
+
+        .dev-cost-grid {
+            display: grid;
+            gap: 2%;
+            margin-top: 2%;
+        }
+
+        .cost-item {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 3%;
+            border-left: 4px solid #667eea;
+        }
+
+        .cost-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2%;
+        }
+
+        .cost-item-name {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .cost-item-amount {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        .cost-item-controls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2%;
+            margin-top: 2%;
+        }
+
+        .cost-item-input {
+            padding: 2%;
+            border: 2px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 0.7rem;
+            text-align: center;
+        }
+
+        .cost-summary {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 4%;
+            border-radius: 8px;
+            margin-top: 3%;
+            text-align: center;
+        }
+
+        .cost-summary h4 {
+            font-size: 0.85rem;
+            opacity: 0.9;
+            margin-bottom: 1%;
+        }
+
+        .cost-summary .total {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 2% 0;
+        }
+
+        .cost-summary .breakdown {
+            font-size: 0.7rem;
+            opacity: 0.9;
+            margin-top: 2%;
+        }
+
+        .location-scorer {
+            margin-top: 2%;
+        }
+
+        .score-category {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 3%;
+            margin-bottom: 2%;
+        }
+
+        .score-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2%;
+        }
+
+        .score-name {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .score-value {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        .score-slider-container {
+            position: relative;
+        }
+
+        .score-labels {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.65rem;
+            color: #999;
+            margin-top: 1%;
+        }
+
+        .overall-score-card {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 4%;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 3%;
+        }
+
+        .overall-score-card h3 {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-bottom: 2%;
+        }
+
+        .overall-score-number {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .overall-score-label {
+            font-size: 0.8rem;
+            margin-top: 1%;
+            opacity: 0.9;
+        }
+
+        .score-rating {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-top: 2%;
+            padding: 2% 4%;
+            background: rgba(255,255,255,0.2);
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        .radar-chart-container {
+            background: white;
+            padding: 4%;
+            border-radius: 8px;
+            margin: 3% 0;
+            text-align: center;
+        }
+
+        .radar-chart {
+            width: 100%;
+            max-width: 300px;
+            height: 300px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .location-comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2%;
+            margin-top: 2%;
+        }
+
+        .location-card {
+            background: #f8f9fa;
+            padding: 3%;
+            border-radius: 8px;
+            border: 2px solid #e0e0e0;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .location-card.selected {
+            border-color: #667eea;
+            background: #f0f3ff;
+        }
+
+        .location-card h4 {
+            font-size: 0.75rem;
+            color: #2c3e50;
+            margin-bottom: 2%;
+        }
+
+        .location-card .score {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        .saved-locations {
+            margin-top: 3%;
+        }
+
+        .save-location-btn {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 3%;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 2%;
+        }
+
+        .recommendation-box {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 3%;
+            border-radius: 6px;
+            margin-top: 3%;
+        }
+
+        .recommendation-box h4 {
+            color: #155724;
+            font-size: 0.8rem;
+            margin-bottom: 1%;
+        }
+
+        .recommendation-box p {
+            color: #155724;
+            font-size: 0.7rem;
+        }
+
+        .cost-category-toggle {
+            display: flex;
+            gap: 2%;
+            margin-bottom: 2%;
+        }
+
+        .toggle-btn {
+            flex: 1;
+            padding: 2%;
+            background: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 0.7rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .toggle-btn.active {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏡 Philippine Lot Buying Guide</h1>
+            <p>Your Complete 2026 Residential Property Reference</p>
+        </div>
+
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showSection('basics')">Basics</button>
+            <button class="nav-tab" onclick="showSection('pricing')">Pricing</button>
+            <button class="nav-tab" onclick="showSection('legal')">Legal</button>
+            <button class="nav-tab" onclick="showSection('process')">Process</button>
+            <button class="nav-tab" onclick="showSection('tips')">Tips</button>
+            <button class="nav-tab" onclick="showSection('calculator')">Calculator</button>
+            <button class="nav-tab" onclick="showSection('loan')">Loan</button>
+            <button class="nav-tab" onclick="showSection('compare')">Compare</button>
+            <button class="nav-tab" onclick="showSection('docs')">Docs</button>
+            <button class="nav-tab" onclick="showSection('timeline')">Timeline</button>
+            <button class="nav-tab" onclick="showSection('glossary')">Glossary</button>
+            <button class="nav-tab" onclick="showSection('development')">Dev Cost</button>
+            <button class="nav-tab" onclick="showSection('location')">Location</button>
+            <button class="nav-tab" onclick="showSection('checklist')">Checklist</button>
+        </div>
+
+        <div class="content">
+            <!-- BASICS SECTION -->
+            <div id="basics" class="section active">
+                <div class="card">
+                    <h3><span class="card-icon">📋</span>Understanding Residential Lots</h3>
+                    <p>A residential lot is a parcel of land designated for building homes. In the Philippines, lot ownership is governed by strict regulations to protect both buyers and the environment.</p>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">📏</span>Common Lot Sizes</h3>
+                    <div class="lot-showcase">
+                        <div class="lot-type">
+                            <h4>Urban Standard</h4>
+                            <p>80-120 sqm</p>
+                        </div>
+                        <div class="lot-type">
+                            <h4>Suburban</h4>
+                            <p>150-300 sqm</p>
+                        </div>
+                        <div class="lot-type">
+                            <h4>Provincial</h4>
+                            <p>300-500 sqm</p>
+                        </div>
+                        <div class="lot-type">
+                            <h4>Estate Lots</h4>
+                            <p>500+ sqm</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">✅</span>Key Advantages</h3>
+                    <ul>
+                        <li>Full ownership and control of property</li>
+                        <li>Potential for value appreciation over time</li>
+                        <li>Design your dream home from scratch</li>
+                        <li>No monthly association dues (unless in subdivision)</li>
+                        <li>Can be passed down to future generations</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">⚠️</span>Important Considerations</h3>
+                    <ul>
+                        <li>Location accessibility and future development</li>
+                        <li>Proximity to essential services (schools, hospitals, markets)</li>
+                        <li>Flood risk and terrain stability</li>
+                        <li>Availability of utilities (water, electricity, internet)</li>
+                        <li>Neighborhood safety and community atmosphere</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PRICING SECTION -->
+            <div id="pricing" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">💰</span>2026 Average Prices per SQM</h3>
+                    <div class="price-range">
+                        <div class="price-card">
+                            <h4>Metro Manila</h4>
+                            <div class="price">₱50K-200K</div>
+                        </div>
+                        <div class="price-card">
+                            <h4>Cavite/Laguna</h4>
+                            <div class="price">₱15K-60K</div>
+                        </div>
+                        <div class="price-card">
+                            <h4>Bulacan/Rizal</h4>
+                            <div class="price">₱12K-50K</div>
+                        </div>
+                        <div class="price-card">
+                            <h4>Provincial</h4>
+                            <div class="price">₱3K-20K</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">📊</span>Price Factors</h3>
+                    <ul>
+                        <li><strong>Location:</strong> Distance from CBD, accessibility</li>
+                        <li><strong>Infrastructure:</strong> Roads, utilities, drainage</li>
+                        <li><strong>Development Stage:</strong> Raw land vs. developed subdivision</li>
+                        <li><strong>Title Type:</strong> TCT is more expensive than CCT</li>
+                        <li><strong>Lot Characteristics:</strong> Corner lot, flat terrain premium</li>
+                        <li><strong>Market Demand:</strong> Growing vs. saturated areas</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">💳</span>Payment Options 2026</h3>
+                    <p><strong>Cash Payment:</strong> Typically 10-20% discount from listed price</p>
+                    <p><strong>In-House Financing:</strong> 20-30% down payment, 2-5 years installment, 12-18% interest</p>
+                    <p><strong>Bank Financing:</strong> 20% down payment, up to 25 years, 6-9% interest rate</p>
+                    <p><strong>Pag-IBIG Financing:</strong> 20% equity, up to 30 years, 5-7% interest rate</p>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Hidden Costs Alert</h4>
+                    <p>Budget for: Transfer tax (0.5-0.75%), documentary stamp tax (1.5%), registration fees (0.25%), broker commission (3-5%), surveying fees, and initial development costs.</p>
+                </div>
+            </div>
+
+            <!-- LEGAL SECTION -->
+            <div id="legal" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">📜</span>Title Types in Philippines</h3>
+                    <p><strong>Original Certificate of Title (OCT):</strong> First title issued for a property</p>
+                    <p><strong>Transfer Certificate of Title (TCT):</strong> Title issued after transfer of ownership</p>
+                    <p><strong>Condominium Certificate of Title (CCT):</strong> For condominium units only</p>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">🔍</span>Title Verification Process</h3>
+                    <ul>
+                        <li>Request certified true copy from Registry of Deeds</li>
+                        <li>Verify owner's name matches seller's ID</li>
+                        <li>Check for liens, mortgages, or encumbrances</li>
+                        <li>Confirm lot technical description and boundaries</li>
+                        <li>Verify tax declaration is updated and paid</li>
+                        <li>Check zoning classification with local government</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">⚖️</span>Required Legal Documents</h3>
+                    <ul>
+                        <li>Deed of Absolute Sale (notarized)</li>
+                        <li>Original Title (TCT/OCT)</li>
+                        <li>Tax Declaration</li>
+                        <li>Real Property Tax Receipts (updated)</li>
+                        <li>Certificate Authorizing Registration (CAR) from BIR</li>
+                        <li>Barangay Clearance</li>
+                        <li>Location Plan and Survey</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>🚨 Red Flags to Avoid</h4>
+                    <p>Beware of: photocopied titles only, unpaid taxes over 5 years, no surveyor's certificate, seller refuses title verification, property in litigation, suspicious low prices, unclear boundaries, verbal promises without documentation.</p>
+                </div>
+            </div>
+
+            <!-- PROCESS SECTION -->
+            <div id="process" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">🗺️</span>Step-by-Step Buying Process</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h4>Phase 1: Research & Selection (1-4 weeks)</h4>
+                            <p>Visit multiple locations, compare prices, assess accessibility, check amenities, evaluate growth potential.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Phase 2: Due Diligence (2-3 weeks)</h4>
+                            <p>Verify title authenticity, check property taxes, conduct ocular inspection, verify zoning, assess flood risk.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Phase 3: Reservation (1-2 weeks)</h4>
+                            <p>Pay reservation fee (₱5K-50K), sign reservation agreement, secure lot allocation, negotiate final price.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Phase 4: Documentation (3-6 weeks)</h4>
+                            <p>Prepare Deed of Sale, process BIR requirements, submit transfer documents, pay taxes and fees.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Phase 5: Payment & Transfer (1-3 months)</h4>
+                            <p>Complete payment, notarize documents, file with Registry of Deeds, receive new title under your name.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">🏦</span>Financing Timeline</h3>
+                    <p><strong>Pag-IBIG Loan:</strong> 2-3 months processing</p>
+                    <p><strong>Bank Loan:</strong> 1-2 months processing</p>
+                    <p><strong>Developer In-House:</strong> 1-2 weeks approval</p>
+                </div>
+            </div>
+
+            <!-- TIPS SECTION -->
+            <div id="tips" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">💡</span>Expert Buying Tips</h3>
+                    <ul>
+                        <li><strong>Buy during off-peak:</strong> November-January often has better deals</li>
+                        <li><strong>Negotiate:</strong> Listed prices typically have 5-15% negotiation room</li>
+                        <li><strong>Visit multiple times:</strong> Check location during weekdays, weekends, and rainy season</li>
+                        <li><strong>Research future developments:</strong> Upcoming infrastructure boosts value</li>
+                        <li><strong>Consider corner lots:</strong> Better for future commercial conversion</li>
+                        <li><strong>Check internet connectivity:</strong> Essential for remote work in 2026</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">🌊</span>Flood Risk Assessment</h3>
+                    <ul>
+                        <li>Check NOAH flood hazard maps online</li>
+                        <li>Ask neighbors about flooding history</li>
+                        <li>Visit during rainy season</li>
+                        <li>Check if lot is elevated from street level</li>
+                        <li>Verify proper drainage system exists</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">🏘️</span>Location Investment Potential</h3>
+                    <p><strong>High Growth Areas 2026:</strong></p>
+                    <ul>
+                        <li>Near upcoming MRT/LRT extensions</li>
+                        <li>Within 5km of business districts</li>
+                        <li>Near airport development zones</li>
+                        <li>Coastal areas with tourism potential</li>
+                        <li>Near universities and industrial parks</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>💼 Work with Professionals</h4>
+                    <p>Hire a licensed real estate broker (3-5% fee), engage a lawyer for title verification (₱15K-30K), hire a licensed surveyor for lot boundaries (₱5K-15K). These costs prevent costly mistakes.</p>
+                </div>
+            </div>
+
+            <!-- CALCULATOR SECTION -->
+            <div id="calculator" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">🧮</span>Total Cost Calculator</h3>
+                    
+                    <div class="input-group">
+                        <label class="calculator-label">Lot Size (sqm)</label>
+                        <input type="number" id="lotSize" class="calculator-input" placeholder="e.g., 120" value="120" oninput="calculateCosts()">
+                        
+                        <label class="calculator-label">Price per SQM (₱)</label>
+                        <input type="number" id="pricePerSqm" class="calculator-input" placeholder="e.g., 25000" value="25000" oninput="calculateCosts()">
+                        
+                        <label class="calculator-label">Location Type</label>
+                        <select id="locationType" class="select-input" onchange="calculateCosts()">
+                            <option value="metro">Metro Manila</option>
+                            <option value="nearby" selected>Nearby Provinces (Cavite/Laguna)</option>
+                            <option value="provincial">Provincial</option>
+                        </select>
+                        
+                        <label class="calculator-label">Include Broker Fee?</label>
+                        <select id="includeBroker" class="select-input" onchange="calculateCosts()">
+                            <option value="yes">Yes (5%)</option>
+                            <option value="no" selected>No</option>
+                        </select>
+                    </div>
+                    
+                    <div class="calculator-result" id="calculatorResult">
+                        <h4>Total Investment Required</h4>
+                        <div class="amount" id="totalAmount">₱0</div>
+                        <p>Base price + All taxes & fees</p>
+                    </div>
+                    
+                    <div class="cost-breakdown">
+                        <h4 style="font-size: 0.85rem; color: #2c3e50; margin-bottom: 2%;">Cost Breakdown</h4>
+                        <div class="breakdown-item">
+                            <span>Lot Price (Base)</span>
+                            <strong id="basePrice">₱0</strong>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Transfer Tax (0.5%)</span>
+                            <strong id="transferTax">₱0</strong>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Documentary Stamp Tax (1.5%)</span>
+                            <strong id="docStamp">₱0</strong>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Registration Fee (0.25%)</span>
+                            <strong id="regFee">₱0</strong>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Notarial Fee</span>
+                            <strong id="notarialFee">₱0</strong>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Surveying Fee</span>
+                            <strong id="surveyFee">₱0</strong>
+                        </div>
+                        <div class="breakdown-item" id="brokerFeeRow" style="display:none;">
+                            <span>Broker Commission (5%)</span>
+                            <strong id="brokerFee">₱0</strong>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Miscellaneous (Xerox, etc.)</span>
+                            <strong id="miscFee">₱5,000</strong>
+                        </div>
+                        <div class="breakdown-item breakdown-total">
+                            <span>TOTAL COST</span>
+                            <strong id="totalCost">₱0</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="warning-box" style="margin-top: 3%;">
+                        <h4>💡 Pro Tip</h4>
+                        <p>Budget an additional 10-15% buffer for unexpected costs and development (fencing, clearing, utilities connection).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LOAN CALCULATOR SECTION -->
+            <div id="loan" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">💰</span>Loan Calculator</h3>
+                    <p style="font-size: 0.75rem; color: #666; margin-bottom: 3%;">Compare financing options and see your monthly payments for Pag-IBIG, Bank, and In-House loans.</p>
+                    
+                    <div class="input-group">
+                        <label class="calculator-label">Property Price (₱)</label>
+                        <input type="number" id="loanPropertyPrice" class="calculator-input" placeholder="e.g., 3000000" value="3000000" oninput="calculateLoans()">
+                        
+                        <label class="calculator-label">Down Payment (%)</label>
+                        <div class="slider-container">
+                            <div class="slider-label">
+                                <span>Down Payment</span>
+                                <strong id="downPaymentDisplay">20%</strong>
+                            </div>
+                            <input type="range" id="loanDownPayment" class="slider" min="10" max="50" value="20" oninput="calculateLoans()">
+                        </div>
+                        
+                        <label class="calculator-label">Loan Term (Years)</label>
+                        <div class="slider-container">
+                            <div class="slider-label">
+                                <span>Loan Duration</span>
+                                <strong id="loanTermDisplay">15 years</strong>
+                            </div>
+                            <input type="range" id="loanTerm" class="slider" min="5" max="30" value="15" oninput="calculateLoans()">
+                        </div>
+                    </div>
+                    
+                    <div class="calculator-result">
+                        <h4>Loan Amount</h4>
+                        <div class="amount" id="loanAmount">₱2,400,000</div>
+                        <p>Amount to be financed after down payment</p>
+                    </div>
+                    
+                    <h4 style="font-size: 0.9rem; color: #2c3e50; margin: 4% 0 2% 0;">Compare Financing Options</h4>
+                    
+                    <div class="loan-comparison">
+                        <!-- Pag-IBIG Loan -->
+                        <div class="loan-option" id="pagibigOption">
+                            <h4>
+                                🏦 Pag-IBIG Loan
+                                <span class="best-badge" id="pagibigBadge" style="display:none;">BEST</span>
+                            </h4>
+                            <div class="monthly-payment">
+                                <div class="amount" id="pagibigMonthly">₱0</div>
+                                <div class="label">Monthly Payment</div>
+                            </div>
+                            <div class="loan-detail">
+                                <span>Interest Rate:</span>
+                                <span class="value">6.5%</span>
+                            </div>
+                            <div class="loan-detail">
+                                <span>Total Interest:</span>
+                                <span class="value" id="pagibigInterest">₱0</span>
+                            </div>
+                            <div class="loan-detail">
+                                <span>Total Payment:</span>
+                                <span class="value" id="pagibigTotal">₱0</span>
+                            </div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">✓ Lowest interest rate ✓ Up to 30 years ✓ For members only</p>
+                        </div>
+                        
+                        <!-- Bank Loan -->
+                        <div class="loan-option" id="bankOption">
+                            <h4>
+                                🏛️ Bank Loan
+                                <span class="best-badge" id="bankBadge" style="display:none;">BEST</span>
+                            </h4>
+                            <div class="monthly-payment">
+                                <div class="amount" id="bankMonthly">₱0</div>
+                                <div class="label">Monthly Payment</div>
+                            </div>
+                            <div class="loan-detail">
+                                <span>Interest Rate:</span>
+                                <span class="value">8.0%</span>
+                            </div>
+                            <div class="loan-detail">
+                                <span>Total Interest:</span>
+                                <span class="value" id="bankInterest">₱0</span>
+                            </div>
+                            <div class="loan-detail">
+                                <span>Total Payment:</span>
+                                <span class="value" id="bankTotal">₱0</span>
+                            </div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">✓ Flexible terms ✓ Fast approval ✓ Up to 25 years</p>
+                        </div>
+                        
+                        <!-- In-House Loan -->
+                        <div class="loan-option" id="inhouseOption">
+                            <h4>
+                                🏘️ In-House Financing
+                                <span class="best-badge" id="inhouseBadge" style="display:none;">BEST</span>
+                            </h4>
+                            <div class="monthly-payment">
+                                <div class="amount" id="inhouseMonthly">₱0</div>
+                                <div class="label">Monthly Payment</div>
+                            </div>
+                            <div class="loan-detail">
+                                <span>Interest Rate:</span>
+                                <span class="value">15.0%</span>
+                            </div>
+                            <div class="loan-detail">
+                                <span>Total Interest:</span>
+                                <span class="value" id="inhouseInterest">₱0</span>
+                            </div>
+                            <div class="loan-detail">
+                                <span>Total Payment:</span>
+                                <span class="value" id="inhouseTotal">₱0</span>
+                            </div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">✓ Easy approval ✓ No bank requirements ✓ Shorter terms (5-10 years)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="warning-box" style="margin-top: 3%;">
+                        <h4>💡 Loan Tips</h4>
+                        <p>• Larger down payment = lower monthly payments and less interest</p>
+                        <p>• Pag-IBIG requires membership contributions</p>
+                        <p>• Banks require good credit history and income documents</p>
+                        <p>• In-house is fastest but most expensive over time</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COMPARE SECTION -->
+            <div id="compare" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">📊</span>Compare Properties</h3>
+                    <p style="font-size: 0.75rem; color: #666; margin-bottom: 3%;">Save and compare multiple lot options side-by-side to make the best decision.</p>
+                    
+                    <button class="add-property-btn" onclick="openAddPropertyModal()">+ Add Property</button>
+                    
+                    <div id="propertiesList">
+                        <!-- Properties will be added here dynamically -->
+                    </div>
+                    
+                    <div id="comparisonSection" style="display:none;">
+                        <h4 style="font-size: 0.9rem; color: #2c3e50; margin: 3% 0 2% 0;">Comparison Table</h4>
+                        <div class="compare-table">
+                            <table id="comparisonTable">
+                                <thead>
+                                    <tr>
+                                        <th>Property</th>
+                                        <th>Location</th>
+                                        <th>Size</th>
+                                        <th>Price/sqm</th>
+                                        <th>Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="comparisonBody">
+                                    <!-- Comparison rows will be added here -->
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <div id="recommendation" style="margin-top: 3%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DOCUMENT TRACKER SECTION -->
+            <div id="docs" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">📋</span>Document Tracker</h3>
+                    <p style="font-size: 0.75rem; color: #666; margin-bottom: 3%;">Track all required documents for your lot purchase. Mark as complete and set expiry dates to stay organized.</p>
+                    
+                    <div class="progress-container">
+                        <h4 style="font-size: 0.85rem; color: #2c3e50; margin-bottom: 2%;">Overall Progress</h4>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar-fill" id="docProgressBar">0%</div>
+                        </div>
+                        <div class="progress-stats">
+                            <div class="progress-stat">
+                                <div class="number" id="completedCount">0</div>
+                                <div class="label">Completed</div>
+                            </div>
+                            <div class="progress-stat">
+                                <div class="number" id="pendingCount">14</div>
+                                <div class="label">Pending</div>
+                            </div>
+                            <div class="progress-stat">
+                                <div class="number" id="expiringCount">0</div>
+                                <div class="label">Expiring</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h4 style="font-size: 0.9rem; color: #2c3e50; margin: 3% 0 2% 0;">Required Documents</h4>
+                    
+                    <div id="documentsList">
+                        <!-- Documents will be rendered here -->
+                    </div>
+                    
+                    <button class="btn" onclick="resetDocuments()" style="background: #6c757d;">Reset All Documents</button>
+                </div>
+            </div>
+
+            <!-- TIMELINE PLANNER SECTION -->
+            <div id="timeline" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">📅</span>Personalized Timeline Planner</h3>
+                    <p style="font-size: 0.75rem; color: #666; margin-bottom: 3%;">Track your progress through each phase of buying your lot. Check off milestones as you complete them.</p>
+                    
+                    <div class="timeline-stats">
+                        <div class="timeline-stat">
+                            <div class="number" id="completedMilestones">0/25</div>
+                            <div class="label">Milestones Done</div>
+                        </div>
+                        <div class="timeline-stat">
+                            <div class="number" id="estimatedWeeks">12-18</div>
+                            <div class="label">Weeks Estimated</div>
+                        </div>
+                    </div>
+                    
+                    <div id="timelinePhases">
+                        <!-- Timeline phases will be rendered here -->
+                    </div>
+                    
+                    <button class="btn" onclick="resetTimeline()" style="background: #6c757d;">Reset Timeline</button>
+                </div>
+            </div>
+
+            <!-- GLOSSARY SECTION -->
+            <div id="glossary" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">📚</span>Real Estate Glossary</h3>
+                    <p style="font-size: 0.75rem; color: #666; margin-bottom: 3%;">Understanding property terms and Filipino real estate jargon.</p>
+                    
+                    <div class="glossary-search">
+                        <input type="text" class="search-input" id="glossarySearch" placeholder="🔍 Search terms..." oninput="filterGlossary()">
+                    </div>
+                    
+                    <div class="glossary-categories">
+                        <button class="category-btn active" onclick="filterByCategory('All')">All</button>
+                        <button class="category-btn" onclick="filterByCategory('Legal')">Legal</button>
+                        <button class="category-btn" onclick="filterByCategory('Financial')">Financial</button>
+                        <button class="category-btn" onclick="filterByCategory('Property')">Property</button>
+                        <button class="category-btn" onclick="filterByCategory('Process')">Process</button>
+                    </div>
+                    
+                    <div class="glossary-grid" id="glossaryTerms">
+                        <!-- Glossary terms will be rendered here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- DEVELOPMENT COST ESTIMATOR SECTION -->
+            <div id="development" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">🏗️</span>Development Cost Estimator</h3>
+                    <p style="font-size: 0.75rem; color: #666; margin-bottom: 3%;">Calculate all costs to develop your lot. Don't get surprised by hidden expenses!</p>
+                    
+                    <div class="input-group">
+                        <label class="calculator-label">Lot Size (sqm)</label>
+                        <input type="number" id="devLotSize" class="calculator-input" placeholder="e.g., 120" value="120" oninput="calculateDevelopmentCosts()">
+                        
+                        <label class="calculator-label">Location Type</label>
+                        <select id="devLocation" class="select-input" onchange="calculateDevelopmentCosts()">
+                            <option value="metro">Metro Manila</option>
+                            <option value="nearby" selected>Nearby Provinces</option>
+                            <option value="provincial">Provincial</option>
+                        </select>
+                        
+                        <label class="calculator-label">Lot Condition</label>
+                        <select id="lotCondition" class="select-input" onchange="calculateDevelopmentCosts()">
+                            <option value="cleared">Already Cleared & Flat</option>
+                            <option value="rough" selected>Rough Terrain (needs clearing)</option>
+                            <option value="sloped">Sloped (needs leveling)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="cost-category-toggle">
+                        <button class="toggle-btn active" onclick="toggleCostView('basic')">Basic</button>
+                        <button class="toggle-btn" onclick="toggleCostView('premium')">Premium</button>
+                    </div>
+                    
+                    <h4 style="font-size: 0.9rem; color: #2c3e50; margin: 3% 0 2% 0;">Development Costs Breakdown</h4>
+                    
+                    <div class="dev-cost-grid" id="devCostList">
+                        <!-- Cost items will be rendered here -->
+                    </div>
+                    
+                    <div class="cost-summary">
+                        <h4>Total Development Cost</h4>
+                        <div class="total" id="devTotalCost">₱0</div>
+                        <div class="breakdown" id="devCostBreakdown">Land + Development = ₱0 total investment</div>
+                    </div>
+                    
+                    <div class="warning-box" style="margin-top: 3%;">
+                        <h4>💡 Pro Tips</h4>
+                        <p>• Get 3 quotes from different contractors</p>
+                        <p>• Add 15-20% buffer for unexpected costs</p>
+                        <p>• Phase development to spread costs over time</p>
+                        <p>• Join homeowner associations for bulk discounts</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LOCATION SCORE CARD SECTION -->
+            <div id="location" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">📍</span>Location Score Card</h3>
+                    <p style="font-size: 0.75rem; color: #666; margin-bottom: 3%;">Rate and compare locations objectively. Score each factor from 1 (poor) to 10 (excellent).</p>
+                    
+                    <div class="overall-score-card">
+                        <h3>Overall Location Score</h3>
+                        <div class="overall-score-number" id="overallScore">0.0</div>
+                        <div class="overall-score-label">out of 10</div>
+                        <div class="score-rating" id="scoreRating">Not Rated</div>
+                    </div>
+                    
+                    <div class="radar-chart-container">
+                        <h4 style="font-size: 0.85rem; color: #2c3e50; margin-bottom: 3%;">Score Visualization</h4>
+                        <canvas id="radarChart" class="radar-chart"></canvas>
+                    </div>
+                    
+                    <h4 style="font-size: 0.9rem; color: #2c3e50; margin: 3% 0 2% 0;">Rate Each Factor</h4>
+                    
+                    <div class="location-scorer">
+                        <div class="score-category">
+                            <div class="score-header">
+                                <div class="score-name">🚗 Accessibility</div>
+                                <div class="score-value" id="accessScore">5</div>
+                            </div>
+                            <div class="score-slider-container">
+                                <input type="range" class="slider" id="accessSlider" min="1" max="10" value="5" oninput="updateLocationScore()">
+                                <div class="score-labels">
+                                    <span>Poor</span>
+                                    <span>Average</span>
+                                    <span>Excellent</span>
+                                </div>
+                            </div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">Roads quality, traffic, distance to city center</p>
+                        </div>
+                        
+                        <div class="score-category">
+                            <div class="score-header">
+                                <div class="score-name">🏥 Amenities</div>
+                                <div class="score-value" id="amenitiesScore">5</div>
+                            </div>
+                            <div class="score-slider-container">
+                                <input type="range" class="slider" id="amenitiesSlider" min="1" max="10" value="5" oninput="updateLocationScore()">
+                                <div class="score-labels">
+                                    <span>Poor</span>
+                                    <span>Average</span>
+                                    <span>Excellent</span>
+                                </div>
+                            </div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">Schools, hospitals, malls, markets nearby</p>
+                        </div>
+                        
+                        <div class="score-category">
+                            <div class="score-header">
+                                <div class="score-name">🛡️ Safety</div>
+                                <div class="score-value" id="safetyScore">5</div>
+                            </div>
+                            <div class="score-slider-container">
+                                <input type="range" class="slider" id="safetySlider" min="1" max="10" value="5" oninput="updateLocationScore()">
+                                <div class="score-labels">
+                                    <span>Poor</span>
+                                    <span>Average</span>
+                                    <span>Excellent</span>
+                                </div>
+                            </div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">Crime rate, security, neighborhood quality</p>
+                        </div>
+                        
+                        <div class="score-category">
+                            <div class="score-header">
+                                <div class="score-name">🌊 Flood Risk (inverted)</div>
+                                <div class="score-value" id="floodScore">5</div>
+                            </div>
+                            <div class="score-slider-container">
+                                <input type="range" class="slider" id="floodSlider" min="1" max="10" value="5" oninput="updateLocationScore()">
+                                <div class="score-labels">
+                                    <span>Floods Often</span>
+                                    <span>Sometimes</span>
+                                    <span>Never Floods</span>
+                                </div>
+                            </div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">Check NOAH maps, ask locals, visit during rainy season</p>
+                        </div>
+                        
+                        <div class="score-category">
+                            <div class="score-header">
+                                <div class="score-name">📈 Investment Potential</div>
+                                <div class="score-value" id="investmentScore">5</div>
+                            </div>
+                            <div class="score-slider-container">
+                                <input type="range" class="slider" id="investmentSlider" min="1" max="10" value="5" oninput="updateLocationScore()">
+                                <div class="score-labels">
+                                    <span>Low</span>
+                                    <span>Medium</span>
+                                    <span>High</span>
+                                </div>
+                            </div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">Future infrastructure, development plans, appreciation history</p>
+                        </div>
+                        
+                        <div class="score-category">
+                            <div class="score-header">
+                                <div class="score-name">⚡ Utilities</div>
+                                <div class="score-value" id="utilitiesScore">5</div>
+                            </div>
+                            <div class="score-slider-container">
+                                <input type="range" class="slider" id="utilitiesSlider" min="1" max="10" value="5" oninput="updateLocationScore()">
+                                <div class="score-labels">
+                                    <span>Poor</span>
+                                    <span>Average</span>
+                                    <span>Excellent</span>
+                                </div>
+                            </div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">Water, electricity, internet availability and reliability</p>
+                        </div>
+                    </div>
+                    
+                    <div id="locationRecommendation">
+                        <!-- Recommendation will appear here -->
+                    </div>
+                    
+                    <button class="save-location-btn" onclick="saveLocationScore()">💾 Save This Location Score</button>
+                    
+                    <div class="saved-locations" id="savedLocationsList">
+                        <!-- Saved locations will appear here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHECKLIST SECTION -->
+            <div id="tips" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">💡</span>Expert Buying Tips</h3>
+                    <ul>
+                        <li><strong>Buy during off-peak:</strong> November-January often has better deals</li>
+                        <li><strong>Negotiate:</strong> Listed prices typically have 5-15% negotiation room</li>
+                        <li><strong>Visit multiple times:</strong> Check location during weekdays, weekends, and rainy season</li>
+                        <li><strong>Research future developments:</strong> Upcoming infrastructure boosts value</li>
+                        <li><strong>Consider corner lots:</strong> Better for future commercial conversion</li>
+                        <li><strong>Check internet connectivity:</strong> Essential for remote work in 2026</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">🌊</span>Flood Risk Assessment</h3>
+                    <ul>
+                        <li>Check NOAH flood hazard maps online</li>
+                        <li>Ask neighbors about flooding history</li>
+                        <li>Visit during rainy season</li>
+                        <li>Check if lot is elevated from street level</li>
+                        <li>Verify proper drainage system exists</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">🏘️</span>Location Investment Potential</h3>
+                    <p><strong>High Growth Areas 2026:</strong></p>
+                    <ul>
+                        <li>Near upcoming MRT/LRT extensions</li>
+                        <li>Within 5km of business districts</li>
+                        <li>Near airport development zones</li>
+                        <li>Coastal areas with tourism potential</li>
+                        <li>Near universities and industrial parks</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>💼 Work with Professionals</h4>
+                    <p>Hire a licensed real estate broker (3-5% fee), engage a lawyer for title verification (₱15K-30K), hire a licensed surveyor for lot boundaries (₱5K-15K). These costs prevent costly mistakes.</p>
+                </div>
+            </div>
+
+            <!-- CHECKLIST SECTION -->
+            <div id="checklist" class="section">
+                <div class="card">
+                    <h3><span class="card-icon">✓</span>Pre-Purchase Checklist</h3>
+                    <div class="checklist">
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Verified original title at Registry of Deeds</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Checked for liens, mortgages, and encumbrances</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Confirmed tax declaration and all taxes paid</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Conducted ocular inspection multiple times</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Verified lot boundaries with surveyor</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Checked zoning classification at City Hall</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Assessed flood risk (NOAH maps + locals)</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Verified utilities availability (water, power)</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Checked road access and easement rights</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Confirmed seller's identity and authority</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Reviewed all contracts with lawyer</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Calculated total costs including taxes/fees</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Secured financing pre-approval if applicable</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Got barangay clearance and certifications</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox" onclick="toggleCheck(this)"></div>
+                            <span>Verified no pending cases on property</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3><span class="card-icon">📱</span>Important Contacts</h3>
+                    <p><strong>Registry of Deeds:</strong> Verify titles and ownership</p>
+                    <p><strong>BIR:</strong> Tax clearances and CAR processing</p>
+                    <p><strong>City/Municipal Assessor:</strong> Tax declarations</p>
+                    <p><strong>Barangay Hall:</strong> Local clearances</p>
+                    <p><strong>HLURB:</strong> Subdivision regulations (now DHSUD)</p>
+                </div>
+
+                <button class="btn" onclick="resetChecklist()">Reset Checklist</button>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>📍 Philippine Residential Lot Buying Guide 2026</p>
+            <p>For informational purposes only. Consult professionals for specific advice.</p>
+        </div>
+    </div>
+
+    <!-- Add Property Modal -->
+    <div id="addPropertyModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add Property</h3>
+                <button class="close-modal" onclick="closeAddPropertyModal()">Close</button>
+            </div>
+            
+            <label class="calculator-label">Property Name</label>
+            <input type="text" id="propName" class="calculator-input" placeholder="e.g., Vista Verde Lot 12">
+            
+            <label class="calculator-label">Location</label>
+            <input type="text" id="propLocation" class="calculator-input" placeholder="e.g., Bacoor, Cavite">
+            
+            <label class="calculator-label">Lot Size (sqm)</label>
+            <input type="number" id="propSize" class="calculator-input" placeholder="e.g., 120">
+            
+            <label class="calculator-label">Price per SQM (₱)</label>
+            <input type="number" id="propPriceSqm" class="calculator-input" placeholder="e.g., 25000">
+            
+            <label class="calculator-label">Total Price (₱)</label>
+            <input type="number" id="propTotalPrice" class="calculator-input" placeholder="e.g., 3000000">
+            
+            <label class="calculator-label">Notes (Optional)</label>
+            <input type="text" id="propNotes" class="calculator-input" placeholder="e.g., Near hospital, good schools">
+            
+            <button class="btn" onclick="addProperty()">Save Property</button>
+        </div>
+    </div>
+
+    <script>
+        // Section navigation
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.classList.remove('active'));
+            
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+            
+            // Scroll to top of content
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+
+        // ===== CALCULATOR FUNCTIONS =====
+        function calculateCosts() {
+            const lotSize = parseFloat(document.getElementById('lotSize').value) || 0;
+            const pricePerSqm = parseFloat(document.getElementById('pricePerSqm').value) || 0;
+            const locationType = document.getElementById('locationType').value;
+            const includeBroker = document.getElementById('includeBroker').value;
+            
+            // Base price
+            const basePrice = lotSize * pricePerSqm;
+            
+            // Calculate taxes and fees
+            const transferTax = basePrice * 0.005; // 0.5%
+            const docStamp = basePrice * 0.015; // 1.5%
+            const regFee = basePrice * 0.0025; // 0.25%
+            
+            // Notarial fee (tiered)
+            let notarialFee = 15000;
+            if (basePrice > 5000000) notarialFee = 30000;
+            else if (basePrice > 3000000) notarialFee = 25000;
+            else if (basePrice > 1000000) notarialFee = 20000;
+            
+            // Survey fee (based on location)
+            let surveyFee = 10000;
+            if (locationType === 'metro') surveyFee = 15000;
+            else if (locationType === 'provincial') surveyFee = 8000;
+            
+            // Broker fee (optional)
+            const brokerFee = includeBroker === 'yes' ? basePrice * 0.05 : 0;
+            
+            // Misc fees
+            const miscFee = 5000;
+            
+            // Total
+            const totalCost = basePrice + transferTax + docStamp + regFee + notarialFee + surveyFee + brokerFee + miscFee;
+            
+            // Update display
+            document.getElementById('basePrice').textContent = formatPeso(basePrice);
+            document.getElementById('transferTax').textContent = formatPeso(transferTax);
+            document.getElementById('docStamp').textContent = formatPeso(docStamp);
+            document.getElementById('regFee').textContent = formatPeso(regFee);
+            document.getElementById('notarialFee').textContent = formatPeso(notarialFee);
+            document.getElementById('surveyFee').textContent = formatPeso(surveyFee);
+            document.getElementById('brokerFee').textContent = formatPeso(brokerFee);
+            document.getElementById('totalCost').textContent = formatPeso(totalCost);
+            document.getElementById('totalAmount').textContent = formatPeso(totalCost);
+            
+            // Show/hide broker fee row
+            document.getElementById('brokerFeeRow').style.display = includeBroker === 'yes' ? 'flex' : 'none';
+        }
+        
+        function formatPeso(amount) {
+            return '₱' + amount.toLocaleString('en-PH', {minimumFractionDigits: 0, maximumFractionDigits: 0});
+        }
+
+        // ===== LOAN CALCULATOR FUNCTIONS =====
+        function calculateLoans() {
+            const propertyPrice = parseFloat(document.getElementById('loanPropertyPrice').value) || 0;
+            const downPaymentPercent = parseFloat(document.getElementById('loanDownPayment').value);
+            const loanTermYears = parseFloat(document.getElementById('loanTerm').value);
+            
+            // Update sliders display
+            document.getElementById('downPaymentDisplay').textContent = downPaymentPercent + '%';
+            document.getElementById('loanTermDisplay').textContent = loanTermYears + ' years';
+            
+            // Calculate loan amount
+            const downPaymentAmount = propertyPrice * (downPaymentPercent / 100);
+            const loanAmount = propertyPrice - downPaymentAmount;
+            document.getElementById('loanAmount').textContent = formatPeso(loanAmount);
+            
+            // Interest rates
+            const pagibigRate = 0.065; // 6.5%
+            const bankRate = 0.08; // 8%
+            const inhouseRate = 0.15; // 15%
+            
+            // Calculate monthly payments
+            const pagibigMonthly = calculateMonthlyPayment(loanAmount, pagibigRate, loanTermYears);
+            const bankMonthly = calculateMonthlyPayment(loanAmount, bankRate, loanTermYears);
+            const inhouseMonthly = calculateMonthlyPayment(loanAmount, inhouseRate, Math.min(loanTermYears, 10)); // Max 10 years
+            
+            // Calculate totals
+            const pagibigTotal = pagibigMonthly * loanTermYears * 12;
+            const bankTotal = bankMonthly * loanTermYears * 12;
+            const inhouseTotal = inhouseMonthly * Math.min(loanTermYears, 10) * 12;
+            
+            const pagibigInterest = pagibigTotal - loanAmount;
+            const bankInterest = bankTotal - loanAmount;
+            const inhouseInterest = inhouseTotal - loanAmount;
+            
+            // Update Pag-IBIG
+            document.getElementById('pagibigMonthly').textContent = formatPeso(pagibigMonthly);
+            document.getElementById('pagibigInterest').textContent = formatPeso(pagibigInterest);
+            document.getElementById('pagibigTotal').textContent = formatPeso(pagibigTotal);
+            
+            // Update Bank
+            document.getElementById('bankMonthly').textContent = formatPeso(bankMonthly);
+            document.getElementById('bankInterest').textContent = formatPeso(bankInterest);
+            document.getElementById('bankTotal').textContent = formatPeso(bankTotal);
+            
+            // Update In-House
+            document.getElementById('inhouseMonthly').textContent = formatPeso(inhouseMonthly);
+            document.getElementById('inhouseInterest').textContent = formatPeso(inhouseInterest);
+            document.getElementById('inhouseTotal').textContent = formatPeso(inhouseTotal);
+            
+            // Determine best option (lowest total payment)
+            const options = [
+                {name: 'pagibig', total: pagibigTotal},
+                {name: 'bank', total: bankTotal},
+                {name: 'inhouse', total: inhouseTotal}
+            ];
+            
+            const bestOption = options.reduce((min, curr) => curr.total < min.total ? curr : min);
+            
+            // Reset all badges and styling
+            ['pagibig', 'bank', 'inhouse'].forEach(name => {
+                document.getElementById(name + 'Badge').style.display = 'none';
+                document.getElementById(name + 'Option').classList.remove('best');
+            });
+            
+            // Highlight best option
+            document.getElementById(bestOption.name + 'Badge').style.display = 'inline-block';
+            document.getElementById(bestOption.name + 'Option').classList.add('best');
+        }
+        
+        function calculateMonthlyPayment(principal, annualRate, years) {
+            const monthlyRate = annualRate / 12;
+            const numberOfPayments = years * 12;
+            
+            if (monthlyRate === 0) return principal / numberOfPayments;
+            
+            const monthlyPayment = principal * (monthlyRate * Math.pow(1 + monthlyRate, numberOfPayments)) / 
+                                   (Math.pow(1 + monthlyRate, numberOfPayments) - 1);
+            
+            return monthlyPayment;
+        }
+
+        // ===== DOCUMENT TRACKER FUNCTIONS =====
+        const documentTemplates = [
+            {id: 1, name: 'Transfer Certificate of Title (TCT)', validity: 'Permanent', category: 'Title'},
+            {id: 2, name: 'Tax Declaration', validity: '1 year', category: 'Tax'},
+            {id: 3, name: 'Real Property Tax Receipts', validity: '1 year', category: 'Tax'},
+            {id: 4, name: 'Certificate Authorizing Registration (CAR)', validity: '60 days', category: 'BIR'},
+            {id: 5, name: 'Deed of Absolute Sale', validity: 'Permanent', category: 'Legal'},
+            {id: 6, name: 'Barangay Clearance', validity: '6 months', category: 'Local'},
+            {id: 7, name: 'Location Plan', validity: '1 year', category: 'Survey'},
+            {id: 8, name: 'Survey Certificate', validity: '1 year', category: 'Survey'},
+            {id: 9, name: "Seller's ID (Valid Government ID)", validity: '5 years', category: 'Identity'},
+            {id: 10, name: "Buyer's ID (Valid Government ID)", validity: '5 years', category: 'Identity'},
+            {id: 11, name: 'Community Tax Certificate (Cedula)', validity: '1 year', category: 'Tax'},
+            {id: 12, name: 'Certificate of No Improvement', validity: '6 months', category: 'Local'},
+            {id: 13, name: 'Zoning Clearance', validity: '1 year', category: 'Local'},
+            {id: 14, name: 'Loan Approval (if applicable)', validity: '3 months', category: 'Financing'}
+        ];
+        
+        let documents = [];
+        
+        function initializeDocuments() {
+            documents = documentTemplates.map(doc => ({
+                ...doc,
+                completed: false,
+                completedDate: null,
+                expiryDate: null
+            }));
+            renderDocuments();
+        }
+        
+        function renderDocuments() {
+            const container = document.getElementById('documentsList');
+            
+            container.innerHTML = documents.map(doc => {
+                const status = getDocumentStatus(doc);
+                const statusClass = status === 'Completed' ? 'status-completed' : 
+                                   status === 'Expiring Soon' ? 'status-expiring' :
+                                   status === 'Expired' ? 'status-expired' : 'status-pending';
+                
+                const itemClass = doc.completed ? 'completed' : 
+                                 status === 'Expiring Soon' ? 'expiring' :
+                                 status === 'Expired' ? 'expired' : '';
+                
+                return `
+                    <div class="doc-item ${itemClass}">
+                        <div class="doc-header">
+                            <div class="doc-title">${doc.name}</div>
+                            <div class="doc-status ${statusClass}">${status}</div>
+                        </div>
+                        <div class="doc-info">
+                            <strong>Category:</strong> ${doc.category} | 
+                            <strong>Validity:</strong> ${doc.validity}
+                        </div>
+                        ${doc.completedDate ? `<div class="doc-info">✓ Completed: ${doc.completedDate}</div>` : ''}
+                        ${doc.expiryDate ? `<div class="doc-info">⏰ Expires: ${doc.expiryDate}</div>` : ''}
+                        <div class="doc-actions">
+                            ${!doc.completed ? 
+                                `<button class="doc-btn complete" onclick="markDocumentComplete(${doc.id})">✓ Mark Complete</button>` :
+                                `<button class="doc-btn reset" onclick="markDocumentIncomplete(${doc.id})">↺ Mark Incomplete</button>`
+                            }
+                            ${doc.completed && doc.validity !== 'Permanent' ? 
+                                `<button class="doc-btn date" onclick="setExpiryDate(${doc.id})">Set Expiry</button>` : ''
+                            }
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            
+            updateDocumentStats();
+        }
+        
+        function getDocumentStatus(doc) {
+            if (!doc.completed) return 'Pending';
+            if (!doc.expiryDate || doc.validity === 'Permanent') return 'Completed';
+            
+            const today = new Date();
+            const expiry = new Date(doc.expiryDate);
+            const daysUntilExpiry = Math.ceil((expiry - today) / (1000 * 60 * 60 * 24));
+            
+            if (daysUntilExpiry < 0) return 'Expired';
+            if (daysUntilExpiry <= 30) return 'Expiring Soon';
+            return 'Completed';
+        }
+        
+        function markDocumentComplete(id) {
+            const doc = documents.find(d => d.id === id);
+            if (doc) {
+                doc.completed = true;
+                doc.completedDate = new Date().toLocaleDateString('en-PH');
+                
+                // Auto-set expiry date based on validity
+                if (doc.validity !== 'Permanent') {
+                    const today = new Date();
+                    const validityMap = {
+                        '60 days': 60,
+                        '3 months': 90,
+                        '6 months': 180,
+                        '1 year': 365,
+                        '5 years': 1825
+                    };
+                    
+                    const days = validityMap[doc.validity] || 365;
+                    const expiryDate = new Date(today);
+                    expiryDate.setDate(expiryDate.getDate() + days);
+                    doc.expiryDate = expiryDate.toLocaleDateString('en-PH');
+                }
+                
+                renderDocuments();
+            }
+        }
+        
+        function markDocumentIncomplete(id) {
+            const doc = documents.find(d => d.id === id);
+            if (doc) {
+                doc.completed = false;
+                doc.completedDate = null;
+                doc.expiryDate = null;
+                renderDocuments();
+            }
+        }
+        
+        function setExpiryDate(id) {
+            const doc = documents.find(d => d.id === id);
+            if (doc) {
+                const dateInput = prompt('Enter expiry date (MM/DD/YYYY):', doc.expiryDate || '');
+                if (dateInput) {
+                    doc.expiryDate = new Date(dateInput).toLocaleDateString('en-PH');
+                    renderDocuments();
+                }
+            }
+        }
+        
+        function updateDocumentStats() {
+            const completed = documents.filter(d => d.completed && getDocumentStatus(d) === 'Completed').length;
+            const pending = documents.filter(d => !d.completed).length;
+            const expiring = documents.filter(d => getDocumentStatus(d) === 'Expiring Soon' || getDocumentStatus(d) === 'Expired').length;
+            
+            document.getElementById('completedCount').textContent = completed;
+            document.getElementById('pendingCount').textContent = pending;
+            document.getElementById('expiringCount').textContent = expiring;
+            
+            const progressPercent = Math.round((completed / documents.length) * 100);
+            const progressBar = document.getElementById('docProgressBar');
+            progressBar.style.width = progressPercent + '%';
+            progressBar.textContent = progressPercent + '%';
+        }
+        
+        function resetDocuments() {
+            if (confirm('Are you sure you want to reset all documents? This cannot be undone.')) {
+                initializeDocuments();
+            }
+        }
+
+        // ===== TIMELINE PLANNER FUNCTIONS =====
+        const timelinePhases = [
+            {
+                id: 1,
+                name: 'Research & Selection',
+                duration: '1-4 weeks',
+                milestones: [
+                    {id: 1, name: 'Define budget and requirements', description: 'Calculate how much you can afford including all fees'},
+                    {id: 2, name: 'Research target locations', description: 'Visit multiple areas, check accessibility and amenities'},
+                    {id: 3, name: 'Shortlist 3-5 properties', description: 'Create comparison list of top choices'},
+                    {id: 4, name: 'Visit properties multiple times', description: 'Check during different times and weather conditions'},
+                    {id: 5, name: 'Assess flood risk and terrain', description: 'Check NOAH maps and talk to neighbors'}
+                ]
+            },
+            {
+                id: 2,
+                name: 'Due Diligence',
+                duration: '2-3 weeks',
+                milestones: [
+                    {id: 6, name: 'Verify title at Registry of Deeds', description: 'Get certified true copy and check authenticity'},
+                    {id: 7, name: 'Check for liens and encumbrances', description: 'Ensure property has no legal issues'},
+                    {id: 8, name: 'Verify tax declarations and payments', description: 'Confirm all taxes are paid and updated'},
+                    {id: 9, name: 'Check zoning classification', description: 'Visit City Hall to verify land use'},
+                    {id: 10, name: 'Hire surveyor for lot boundaries', description: 'Confirm exact measurements and corners'}
+                ]
+            },
+            {
+                id: 3,
+                name: 'Financing Setup',
+                duration: '2-8 weeks',
+                milestones: [
+                    {id: 11, name: 'Choose financing option', description: 'Decide between Pag-IBIG, bank, or in-house'},
+                    {id: 12, name: 'Prepare financing requirements', description: 'Gather income documents, IDs, employment proof'},
+                    {id: 13, name: 'Submit loan application', description: 'Apply to chosen financial institution'},
+                    {id: 14, name: 'Wait for loan approval', description: 'Follow up on application status'},
+                    {id: 15, name: 'Get loan approval letter', description: 'Receive official financing commitment'}
+                ]
+            },
+            {
+                id: 4,
+                name: 'Reservation & Negotiation',
+                duration: '1-2 weeks',
+                milestones: [
+                    {id: 16, name: 'Negotiate final price', description: 'Discuss discount for cash or package deals'},
+                    {id: 17, name: 'Pay reservation fee', description: 'Secure the lot with initial payment'},
+                    {id: 18, name: 'Sign reservation agreement', description: 'Get written commitment from seller'},
+                    {id: 19, name: 'Review terms and conditions', description: 'Have lawyer check all agreements'}
+                ]
+            },
+            {
+                id: 5,
+                name: 'Documentation & Transfer',
+                duration: '4-8 weeks',
+                milestones: [
+                    {id: 20, name: 'Prepare Deed of Absolute Sale', description: 'Lawyer drafts sale document'},
+                    {id: 21, name: 'Process BIR requirements', description: 'Get CAR and pay capital gains tax'},
+                    {id: 22, name: 'Complete payment', description: 'Pay balance and all fees'},
+                    {id: 23, name: 'Notarize all documents', description: 'Have deed notarized by lawyer'},
+                    {id: 24, name: 'File transfer at Registry of Deeds', description: 'Submit all documents for title transfer'},
+                    {id: 25, name: 'Receive new title', description: 'Get title under your name - YOU OWN IT!'}
+                ]
+            }
+        ];
+        
+        let milestoneStatus = {};
+        
+        function initializeTimeline() {
+            timelinePhases.forEach(phase => {
+                phase.milestones.forEach(milestone => {
+                    milestoneStatus[milestone.id] = false;
+                });
+            });
+            renderTimeline();
+        }
+        
+        function renderTimeline() {
+            const container = document.getElementById('timelinePhases');
+            
+            container.innerHTML = timelinePhases.map(phase => `
+                <div class="phase-container">
+                    <div class="phase-header">
+                        <div class="phase-title">Phase ${phase.id}: ${phase.name}</div>
+                        <div class="phase-duration">${phase.duration}</div>
+                    </div>
+                    <div class="phase-content">
+                        ${phase.milestones.map(milestone => `
+                            <div class="milestone ${milestoneStatus[milestone.id] ? 'completed' : ''}">
+                                <div class="milestone-header">
+                                    <div class="milestone-name">${milestone.name}</div>
+                                    <div class="milestone-checkbox ${milestoneStatus[milestone.id] ? 'checked' : ''}" 
+                                         onclick="toggleMilestone(${milestone.id})"></div>
+                                </div>
+                                <div class="milestone-description">${milestone.description}</div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+            
+            updateTimelineStats();
+        }
+        
+        function toggleMilestone(id) {
+            milestoneStatus[id] = !milestoneStatus[id];
+            renderTimeline();
+        }
+        
+        function updateTimelineStats() {
+            const totalMilestones = Object.keys(milestoneStatus).length;
+            const completedMilestones = Object.values(milestoneStatus).filter(status => status).length;
+            
+            document.getElementById('completedMilestones').textContent = `${completedMilestones}/${totalMilestones}`;
+            
+            // Estimate weeks remaining based on progress
+            const progressPercent = completedMilestones / totalMilestones;
+            const maxWeeks = 18;
+            const minWeeks = 12;
+            const remainingWeeks = Math.ceil((1 - progressPercent) * maxWeeks);
+            
+            if (completedMilestones === totalMilestones) {
+                document.getElementById('estimatedWeeks').textContent = 'Complete! 🎉';
+            } else {
+                document.getElementById('estimatedWeeks').textContent = `${remainingWeeks}-${remainingWeeks + 4} weeks left`;
+            }
+        }
+        
+        function resetTimeline() {
+            if (confirm('Are you sure you want to reset your timeline? This cannot be undone.')) {
+                initializeTimeline();
+            }
+        }
+
+        // ===== GLOSSARY FUNCTIONS =====
+        const glossaryTerms = [
+            {name: 'TCT', full: 'Transfer Certificate of Title', category: 'Legal', tagalog: 'Titulo', definition: 'The main document proving ownership of land in the Philippines. Issued by the Registry of Deeds after property transfer.'},
+            {name: 'OCT', full: 'Original Certificate of Title', category: 'Legal', tagalog: 'Orihinal na Titulo', definition: 'The first title ever issued for a property. Usually from government land or court decree.'},
+            {name: 'Deed of Sale', category: 'Legal', tagalog: 'Kasulatan ng Bilihan', definition: 'Legal document transferring property ownership from seller to buyer. Must be notarized to be valid.'},
+            {name: 'CAR', full: 'Certificate Authorizing Registration', category: 'Financial', tagalog: '', definition: 'BIR document needed to transfer property. Proves all taxes were paid. Valid for 60 days only.'},
+            {name: 'Capital Gains Tax', category: 'Financial', tagalog: 'Buwis sa Kita mula sa Pagbenta', definition: 'Tax paid on profit from selling property. Usually 6% of selling price or zonal value, whichever is higher.'},
+            {name: 'Zonal Value', category: 'Financial', tagalog: 'Halaga ng Lupain ayon sa BIR', definition: 'Minimum property value set by BIR for tax purposes. Based on location. Usually lower than market value.'},
+            {name: 'Sqm', full: 'Square Meter', category: 'Property', tagalog: 'Metro Kuwadrado', definition: 'Unit of measurement for land area. 1 sqm = 10.76 square feet.'},
+            {name: 'Right of Way', category: 'Legal', tagalog: 'Karapatang Dumaan', definition: 'Legal right to pass through another property to access your own. Important for landlocked lots.'},
+            {name: 'Encumbrance', category: 'Legal', tagalog: 'Sagabal sa Titulo', definition: 'Any claim, lien, or liability attached to property. Examples: mortgage, unpaid taxes, court cases.'},
+            {name: 'Lot Area', category: 'Property', tagalog: 'Sukat ng Lupa', definition: 'Total size of the land parcel in square meters. Check title for exact area.'},
+            {name: 'Corner Lot', category: 'Property', tagalog: 'Lote sa Kanto', definition: 'Property located at intersection of two streets. Usually more expensive due to better access and visibility.'},
+            {name: 'Subdivision', category: 'Property', tagalog: 'Subdibisyon', definition: 'Large land divided into smaller residential lots with shared amenities. Governed by homeowners association.'},
+            {name: 'HOA', full: 'Homeowners Association', category: 'Property', tagalog: 'Asosasyon ng mga May-ari', definition: 'Organization managing subdivision. Collects monthly dues for security, maintenance, amenities.'},
+            {name: 'Tax Declaration', category: 'Financial', tagalog: 'Deklarasyon ng Ari-arian', definition: 'Document showing property for tax purposes. Not proof of ownership but needed for transactions.'},
+            {name: 'Registry of Deeds', category: 'Legal', tagalog: 'Tanggapan ng Rehistro', definition: 'Government office keeping records of all land titles. Where you verify and transfer property ownership.'},
+            {name: 'Notarization', category: 'Process', tagalog: 'Pagpapatunay ng Notaryo', definition: 'Process where lawyer certifies document signatures. Required for Deed of Sale to be valid.'},
+            {name: 'Due Diligence', category: 'Process', tagalog: 'Pagsusuri ng Dokumento', definition: 'Careful investigation of property before buying. Includes checking title, taxes, location, legal issues.'},
+            {name: 'Down Payment', category: 'Financial', tagalog: 'Paunang Bayad', definition: 'Initial payment when buying property. Usually 10-30% of total price. Rest paid via loan or installment.'},
+            {name: 'Amortization', category: 'Financial', tagalog: 'Buwanang Hulog', definition: 'Monthly payment for loans. Includes principal amount plus interest.'},
+            {name: 'Flood Zone', category: 'Property', tagalog: 'Lugar na Binabaha', definition: 'Area prone to flooding. Check NOAH flood maps and local history before buying.'},
+            {name: 'Terrain', category: 'Property', tagalog: 'Kaanyuan ng Lupa', definition: 'Physical features of land - flat, sloped, rocky, etc. Affects construction costs.'},
+            {name: 'Easement', category: 'Legal', tagalog: 'Servidumbre', definition: 'Right of others to use part of your property, like for utilities or access road.'},
+            {name: 'Clean Title', category: 'Legal', tagalog: 'Malinis na Titulo', definition: 'Property title with no liens, mortgages, disputes, or other legal issues. Best to buy.'},
+            {name: 'Mother Title', category: 'Legal', tagalog: 'Pangunahing Titulo', definition: 'Original title before subdivision into smaller lots. Needed to verify subdivision legality.'},
+            {name: 'Surveyor', category: 'Process', tagalog: 'Surbeyador', definition: 'Licensed professional who measures and maps land boundaries. Required for property transfer.'},
+            {name: 'Location Plan', category: 'Process', tagalog: 'Plano ng Lokasyon', definition: 'Map showing exact property location, boundaries, and nearby landmarks. Done by surveyor.'},
+            {name: 'Barangay Clearance', category: 'Process', tagalog: 'Barangay Clearance', definition: 'Certificate from barangay hall needed for property transactions. Confirms no local issues.'},
+            {name: 'Pag-IBIG', full: 'Home Development Mutual Fund', category: 'Financial', tagalog: 'Pag-IBIG Fund', definition: 'Government housing loan program with lowest interest rates. Requires membership and contributions.'},
+            {name: 'In-House Financing', category: 'Financial', tagalog: 'Hulugan sa Developer', definition: 'Payment plan directly with property developer. No bank needed but higher interest rates.'},
+            {name: 'ROI', full: 'Return on Investment', category: 'Financial', tagalog: 'Kita mula sa Pamumuhunan', definition: 'Profit earned from property investment. Compare purchase price vs current/future value.'}
+        ];
+        
+        let currentCategory = 'All';
+        
+        function initializeGlossary() {
+            renderGlossary();
+        }
+        
+        function renderGlossary() {
+            const container = document.getElementById('glossaryTerms');
+            const searchTerm = document.getElementById('glossarySearch').value.toLowerCase();
+            
+            let filteredTerms = glossaryTerms;
+            
+            // Filter by category
+            if (currentCategory !== 'All') {
+                filteredTerms = filteredTerms.filter(term => term.category === currentCategory);
+            }
+            
+            // Filter by search
+            if (searchTerm) {
+                filteredTerms = filteredTerms.filter(term => 
+                    term.name.toLowerCase().includes(searchTerm) ||
+                    (term.full && term.full.toLowerCase().includes(searchTerm)) ||
+                    term.definition.toLowerCase().includes(searchTerm) ||
+                    term.tagalog.toLowerCase().includes(searchTerm)
+                );
+            }
+            
+            if (filteredTerms.length === 0) {
+                container.innerHTML = '<div class="no-results">No terms found. Try a different search or category.</div>';
+                return;
+            }
+            
+            container.innerHTML = filteredTerms.map(term => `
+                <div class="glossary-term" onclick="toggleTerm(this)">
+                    <div class="term-header">
+                        <div>
+                            <div class="term-name">${term.name}${term.full ? ` (${term.full})` : ''}</div>
+                            ${term.tagalog ? `<div class="term-tagalog">${term.tagalog}</div>` : ''}
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 2%;">
+                            <div class="term-category">${term.category}</div>
+                            <span class="expand-icon">▼</span>
+                        </div>
+                    </div>
+                    <div class="term-definition">${term.definition}</div>
+                </div>
+            `).join('');
+        }
+        
+        function toggleTerm(element) {
+            const definition = element.querySelector('.term-definition');
+            const icon = element.querySelector('.expand-icon');
+            
+            definition.classList.toggle('show');
+            icon.classList.toggle('rotated');
+        }
+        
+        function filterByCategory(category) {
+            currentCategory = category;
+            
+            // Update active button
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            renderGlossary();
+        }
+        
+        function filterGlossary() {
+            renderGlossary();
+        }
+
+        // ===== DEVELOPMENT COST ESTIMATOR FUNCTIONS =====
+        let costView = 'basic';
+        
+        const developmentCosts = {
+            basic: {
+                fencing: { name: 'Perimeter Fencing', pricePerMeter: { metro: 1800, nearby: 1500, provincial: 1200 }, unit: 'perimeter' },
+                gate: { name: 'Gate Installation', fixed: { metro: 25000, nearby: 20000, provincial: 15000 } },
+                clearing: { name: 'Land Clearing', perSqm: { metro: 150, nearby: 120, provincial: 80 }, condition: ['rough', 'sloped'] },
+                leveling: { name: 'Land Leveling', perSqm: { metro: 200, nearby: 150, provincial: 100 }, condition: ['sloped'] },
+                water: { name: 'Water Connection', fixed: { metro: 15000, nearby: 12000, provincial: 8000 } },
+                electricity: { name: 'Electricity Connection', fixed: { metro: 20000, nearby: 15000, provincial: 10000 } },
+                septic: { name: 'Septic Tank', fixed: { metro: 35000, nearby: 30000, provincial: 25000 } }
+            },
+            premium: {
+                premiumFencing: { name: 'Premium Steel Fence', pricePerMeter: { metro: 3500, nearby: 3000, provincial: 2500 }, unit: 'perimeter' },
+                autoGate: { name: 'Automatic Gate', fixed: { metro: 80000, nearby: 70000, provincial: 60000 } },
+                driveway: { name: 'Concrete Driveway', perSqm: { metro: 800, nearby: 700, provincial: 600 }, fixedArea: 20 },
+                landscaping: { name: 'Basic Landscaping', perSqm: { metro: 300, nearby: 250, provincial: 200 } },
+                lighting: { name: 'Outdoor Lighting', fixed: { metro: 40000, nearby: 35000, provincial: 30000 } },
+                waterSystem: { name: 'Water Storage System', fixed: { metro: 45000, nearby: 40000, provincial: 35000 } },
+                security: { name: 'CCTV System (4 cameras)', fixed: { metro: 35000, nearby: 30000, provincial: 25000 } }
+            }
+        };
+        
+        function calculateDevelopmentCosts() {
+            const lotSize = parseFloat(document.getElementById('devLotSize').value) || 0;
+            const location = document.getElementById('devLocation').value;
+            const condition = document.getElementById('lotCondition').value;
+            
+            const costs = costView === 'basic' ? developmentCosts.basic : developmentCosts.premium;
+            let totalCost = 0;
+            const container = document.getElementById('devCostList');
+            
+            // Calculate perimeter (approximate)
+            const perimeter = 2 * (Math.sqrt(lotSize) + Math.sqrt(lotSize));
+            
+            container.innerHTML = '';
+            
+            for (const [key, cost] of Object.entries(costs)) {
+                // Skip if condition doesn't match
+                if (cost.condition && !cost.condition.includes(condition)) continue;
+                
+                let itemCost = 0;
+                let details = '';
+                
+                if (cost.fixed) {
+                    itemCost = cost.fixed[location];
+                    details = 'Fixed cost';
+                } else if (cost.unit === 'perimeter') {
+                    itemCost = cost.pricePerMeter[location] * perimeter;
+                    details = `${Math.round(perimeter)}m × ${formatPeso(cost.pricePerMeter[location])}/m`;
+                } else if (cost.perSqm) {
+                    const area = cost.fixedArea || lotSize;
+                    itemCost = cost.perSqm[location] * area;
+                    details = `${Math.round(area)}sqm × ${formatPeso(cost.perSqm[location])}/sqm`;
+                }
+                
+                totalCost += itemCost;
+                
+                container.innerHTML += `
+                    <div class="cost-item">
+                        <div class="cost-item-header">
+                            <div class="cost-item-name">${cost.name}</div>
+                            <div class="cost-item-amount">${formatPeso(itemCost)}</div>
+                        </div>
+                        <p style="font-size: 0.65rem; color: #666;">${details}</p>
+                    </div>
+                `;
+            }
+            
+            document.getElementById('devTotalCost').textContent = formatPeso(totalCost);
+            
+            // Calculate total investment (land + development)
+            const landPrice = lotSize * 25000; // Assume ₱25K/sqm average
+            const totalInvestment = landPrice + totalCost;
+            document.getElementById('devCostBreakdown').textContent = 
+                `${formatPeso(landPrice)} (land) + ${formatPeso(totalCost)} (development) = ${formatPeso(totalInvestment)} total`;
+        }
+        
+        function toggleCostView(view) {
+            costView = view;
+            
+            document.querySelectorAll('.toggle-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            calculateDevelopmentCosts();
+        }
+
+        // ===== LOCATION SCORE CARD FUNCTIONS =====
+        let savedLocations = [];
+        let radarChartInstance = null;
+        
+        function updateLocationScore() {
+            const access = parseInt(document.getElementById('accessSlider').value);
+            const amenities = parseInt(document.getElementById('amenitiesSlider').value);
+            const safety = parseInt(document.getElementById('safetySlider').value);
+            const flood = parseInt(document.getElementById('floodSlider').value);
+            const investment = parseInt(document.getElementById('investmentSlider').value);
+            const utilities = parseInt(document.getElementById('utilitiesSlider').value);
+            
+            // Update individual scores
+            document.getElementById('accessScore').textContent = access;
+            document.getElementById('amenitiesScore').textContent = amenities;
+            document.getElementById('safetyScore').textContent = safety;
+            document.getElementById('floodScore').textContent = flood;
+            document.getElementById('investmentScore').textContent = investment;
+            document.getElementById('utilitiesScore').textContent = utilities;
+            
+            // Calculate overall score (weighted average)
+            const weights = { access: 1.2, amenities: 1.1, safety: 1.3, flood: 1.2, investment: 1.0, utilities: 1.1 };
+            const totalWeight = Object.values(weights).reduce((a, b) => a + b, 0);
+            
+            const overallScore = (
+                access * weights.access +
+                amenities * weights.amenities +
+                safety * weights.safety +
+                flood * weights.flood +
+                investment * weights.investment +
+                utilities * weights.utilities
+            ) / totalWeight;
+            
+            document.getElementById('overallScore').textContent = overallScore.toFixed(1);
+            
+            // Update rating
+            let rating = '';
+            let recommendation = '';
+            
+            if (overallScore >= 8.5) {
+                rating = '⭐ EXCELLENT';
+                recommendation = `<div class="recommendation-box"><h4>🎯 Outstanding Location!</h4><p>This location scores exceptionally high across all factors. It's an excellent choice for both living and investment. However, verify all details in person and consider if the premium price is justified.</p></div>`;
+            } else if (overallScore >= 7) {
+                rating = '✅ VERY GOOD';
+                recommendation = `<div class="recommendation-box"><h4>👍 Great Location</h4><p>This location has strong scores in most areas. It's a solid choice that balances quality of life with value. Check the lower-scoring factors to ensure they meet your needs.</p></div>`;
+            } else if (overallScore >= 5.5) {
+                rating = '👌 GOOD';
+                recommendation = `<div class="recommendation-box"><h4>⚖️ Balanced Choice</h4><p>This location offers decent value with some trade-offs. Focus on improving the weakest factors or consider if you can accept the limitations. Good for budget-conscious buyers.</p></div>`;
+            } else if (overallScore >= 4) {
+                rating = '⚠️ FAIR';
+                recommendation = `<div class="warning-box"><h4>⚠️ Proceed with Caution</h4><p>This location has several concerns. The low scores in key areas may impact quality of life and resale value. Only consider if you have specific reasons or if significant improvements are planned.</p></div>`;
+            } else {
+                rating = '❌ POOR';
+                recommendation = `<div class="warning-box"><h4>🚫 Not Recommended</h4><p>This location scores poorly in multiple critical areas. Unless there are exceptional circumstances, we recommend looking for better alternatives. Your investment and quality of life may be at risk.</p></div>`;
+            }
+            
+            document.getElementById('scoreRating').textContent = rating;
+            document.getElementById('locationRecommendation').innerHTML = recommendation;
+            
+            // Update radar chart
+            updateRadarChart([access, amenities, safety, flood, investment, utilities]);
+        }
+        
+        function updateRadarChart(scores) {
+            const canvas = document.getElementById('radarChart');
+            const ctx = canvas.getContext('2d');
+            
+            // Set canvas size
+            canvas.width = 300;
+            canvas.height = 300;
+            
+            const centerX = canvas.width / 2;
+            const centerY = canvas.height / 2;
+            const radius = 120;
+            const labels = ['Access', 'Amenities', 'Safety', 'Flood', 'Investment', 'Utilities'];
+            const angles = labels.map((_, i) => (Math.PI * 2 * i) / labels.length - Math.PI / 2);
+            
+            // Clear canvas
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Draw background circles
+            ctx.strokeStyle = '#e0e0e0';
+            ctx.lineWidth = 1;
+            for (let i = 1; i <= 5; i++) {
+                ctx.beginPath();
+                ctx.arc(centerX, centerY, (radius / 5) * i, 0, Math.PI * 2);
+                ctx.stroke();
+            }
+            
+            // Draw axes
+            ctx.strokeStyle = '#e0e0e0';
+            angles.forEach((angle, i) => {
+                ctx.beginPath();
+                ctx.moveTo(centerX, centerY);
+                const x = centerX + Math.cos(angle) * radius;
+                const y = centerY + Math.sin(angle) * radius;
+                ctx.lineTo(x, y);
+                ctx.stroke();
+                
+                // Draw labels
+                ctx.fillStyle = '#2c3e50';
+                ctx.font = '11px Arial';
+                ctx.textAlign = 'center';
+                const labelX = centerX + Math.cos(angle) * (radius + 20);
+                const labelY = centerY + Math.sin(angle) * (radius + 20);
+                ctx.fillText(labels[i], labelX, labelY);
+            });
+            
+            // Draw score polygon
+            ctx.beginPath();
+            angles.forEach((angle, i) => {
+                const score = scores[i];
+                const distance = (radius / 10) * score;
+                const x = centerX + Math.cos(angle) * distance;
+                const y = centerY + Math.sin(angle) * distance;
+                
+                if (i === 0) ctx.moveTo(x, y);
+                else ctx.lineTo(x, y);
+            });
+            ctx.closePath();
+            
+            // Fill
+            ctx.fillStyle = 'rgba(102, 126, 234, 0.3)';
+            ctx.fill();
+            
+            // Stroke
+            ctx.strokeStyle = '#667eea';
+            ctx.lineWidth = 3;
+            ctx.stroke();
+            
+            // Draw score points
+            angles.forEach((angle, i) => {
+                const score = scores[i];
+                const distance = (radius / 10) * score;
+                const x = centerX + Math.cos(angle) * distance;
+                const y = centerY + Math.sin(angle) * distance;
+                
+                ctx.beginPath();
+                ctx.arc(x, y, 5, 0, Math.PI * 2);
+                ctx.fillStyle = '#667eea';
+                ctx.fill();
+            });
+        }
+        
+        function saveLocationScore() {
+            const locationName = prompt('Enter a name for this location:', 'My Property Location');
+            if (!locationName) return;
+            
+            const scores = {
+                name: locationName,
+                access: parseInt(document.getElementById('accessSlider').value),
+                amenities: parseInt(document.getElementById('amenitiesSlider').value),
+                safety: parseInt(document.getElementById('safetySlider').value),
+                flood: parseInt(document.getElementById('floodSlider').value),
+                investment: parseInt(document.getElementById('investmentSlider').value),
+                utilities: parseInt(document.getElementById('utilitiesSlider').value),
+                overall: parseFloat(document.getElementById('overallScore').textContent),
+                timestamp: new Date().toLocaleString('en-PH')
+            };
+            
+            savedLocations.push(scores);
+            renderSavedLocations();
+        }
+        
+        function renderSavedLocations() {
+            const container = document.getElementById('savedLocationsList');
+            
+            if (savedLocations.length === 0) {
+                container.innerHTML = '';
+                return;
+            }
+            
+            container.innerHTML = `
+                <h4 style="font-size: 0.9rem; color: #2c3e50; margin: 3% 0 2% 0;">Saved Locations (${savedLocations.length})</h4>
+                <div class="location-comparison">
+                    ${savedLocations.map((loc, index) => `
+                        <div class="location-card" onclick="loadLocationScore(${index})">
+                            <h4>${loc.name}</h4>
+                            <div class="score">${loc.overall.toFixed(1)}/10</div>
+                            <p style="font-size: 0.65rem; color: #666; margin-top: 2%;">${loc.timestamp}</p>
+                            <button class="delete-btn" style="margin-top: 2%; width: 100%;" onclick="event.stopPropagation(); deleteLocation(${index})">Delete</button>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+        }
+        
+        function loadLocationScore(index) {
+            const loc = savedLocations[index];
+            
+            document.getElementById('accessSlider').value = loc.access;
+            document.getElementById('amenitiesSlider').value = loc.amenities;
+            document.getElementById('safetySlider').value = loc.safety;
+            document.getElementById('floodSlider').value = loc.flood;
+            document.getElementById('investmentSlider').value = loc.investment;
+            document.getElementById('utilitiesSlider').value = loc.utilities;
+            
+            updateLocationScore();
+        }
+        
+        function deleteLocation(index) {
+            if (confirm('Delete this saved location?')) {
+                savedLocations.splice(index, 1);
+                renderSavedLocations();
+            }
+        }
+
+        // ===== PROPERTY COMPARISON FUNCTIONS =====
+        function calculateCosts() {
+            const lotSize = parseFloat(document.getElementById('lotSize').value) || 0;
+            const pricePerSqm = parseFloat(document.getElementById('pricePerSqm').value) || 0;
+            const locationType = document.getElementById('locationType').value;
+            const includeBroker = document.getElementById('includeBroker').value;
+            
+            // Base price
+            const basePrice = lotSize * pricePerSqm;
+            
+            // Calculate taxes and fees
+            const transferTax = basePrice * 0.005; // 0.5%
+            const docStamp = basePrice * 0.015; // 1.5%
+            const regFee = basePrice * 0.0025; // 0.25%
+            
+            // Notarial fee (tiered)
+            let notarialFee = 15000;
+            if (basePrice > 5000000) notarialFee = 30000;
+            else if (basePrice > 3000000) notarialFee = 25000;
+            else if (basePrice > 1000000) notarialFee = 20000;
+            
+            // Survey fee (based on location)
+            let surveyFee = 10000;
+            if (locationType === 'metro') surveyFee = 15000;
+            else if (locationType === 'provincial') surveyFee = 8000;
+            
+            // Broker fee (optional)
+            const brokerFee = includeBroker === 'yes' ? basePrice * 0.05 : 0;
+            
+            // Misc fees
+            const miscFee = 5000;
+            
+            // Total
+            const totalCost = basePrice + transferTax + docStamp + regFee + notarialFee + surveyFee + brokerFee + miscFee;
+            
+            // Update display
+            document.getElementById('basePrice').textContent = formatPeso(basePrice);
+            document.getElementById('transferTax').textContent = formatPeso(transferTax);
+            document.getElementById('docStamp').textContent = formatPeso(docStamp);
+            document.getElementById('regFee').textContent = formatPeso(regFee);
+            document.getElementById('notarialFee').textContent = formatPeso(notarialFee);
+            document.getElementById('surveyFee').textContent = formatPeso(surveyFee);
+            document.getElementById('brokerFee').textContent = formatPeso(brokerFee);
+            document.getElementById('totalCost').textContent = formatPeso(totalCost);
+            document.getElementById('totalAmount').textContent = formatPeso(totalCost);
+            
+            // Show/hide broker fee row
+            document.getElementById('brokerFeeRow').style.display = includeBroker === 'yes' ? 'flex' : 'none';
+        }
+        
+        function formatPeso(amount) {
+            return '₱' + amount.toLocaleString('en-PH', {minimumFractionDigits: 0, maximumFractionDigits: 0});
+        }
+
+        // ===== PROPERTY COMPARISON FUNCTIONS =====
+        let properties = [];
+        
+        function openAddPropertyModal() {
+            document.getElementById('addPropertyModal').classList.add('active');
+        }
+        
+        function closeAddPropertyModal() {
+            document.getElementById('addPropertyModal').classList.remove('active');
+            // Clear inputs
+            document.getElementById('propName').value = '';
+            document.getElementById('propLocation').value = '';
+            document.getElementById('propSize').value = '';
+            document.getElementById('propPriceSqm').value = '';
+            document.getElementById('propTotalPrice').value = '';
+            document.getElementById('propNotes').value = '';
+        }
+        
+        function addProperty() {
+            const name = document.getElementById('propName').value;
+            const location = document.getElementById('propLocation').value;
+            const size = parseFloat(document.getElementById('propSize').value);
+            const priceSqm = parseFloat(document.getElementById('propPriceSqm').value);
+            const totalPrice = parseFloat(document.getElementById('propTotalPrice').value);
+            const notes = document.getElementById('propNotes').value;
+            
+            if (!name || !location || !size || !priceSqm || !totalPrice) {
+                alert('Please fill in all required fields');
+                return;
+            }
+            
+            const property = {
+                id: Date.now(),
+                name,
+                location,
+                size,
+                priceSqm,
+                totalPrice,
+                notes
+            };
+            
+            properties.push(property);
+            renderProperties();
+            updateComparison();
+            closeAddPropertyModal();
+        }
+        
+        function deleteProperty(id) {
+            if (confirm('Are you sure you want to delete this property?')) {
+                properties = properties.filter(p => p.id !== id);
+                renderProperties();
+                updateComparison();
+            }
+        }
+        
+        function renderProperties() {
+            const container = document.getElementById('propertiesList');
+            
+            if (properties.length === 0) {
+                container.innerHTML = '<p style="text-align:center; color:#999; font-size:0.75rem; padding:3%;">No properties added yet. Click "+ Add Property" to start comparing.</p>';
+                return;
+            }
+            
+            container.innerHTML = properties.map(prop => `
+                <div class="property-card">
+                    <div class="property-header">
+                        <h4>${prop.name}</h4>
+                        <button class="delete-btn" onclick="deleteProperty(${prop.id})">Delete</button>
+                    </div>
+                    <div class="property-detail">
+                        <span>📍 Location:</span>
+                        <strong>${prop.location}</strong>
+                    </div>
+                    <div class="property-detail">
+                        <span>📏 Size:</span>
+                        <strong>${prop.size} sqm</strong>
+                    </div>
+                    <div class="property-detail">
+                        <span>💰 Price/sqm:</span>
+                        <strong>${formatPeso(prop.priceSqm)}</strong>
+                    </div>
+                    <div class="property-detail">
+                        <span>💵 Total Price:</span>
+                        <strong>${formatPeso(prop.totalPrice)}</strong>
+                    </div>
+                    ${prop.notes ? `<div class="property-detail" style="flex-direction:column; margin-top:2%;"><span>📝 Notes:</span><span style="margin-top:1%;">${prop.notes}</span></div>` : ''}
+                </div>
+            `).join('');
+        }
+        
+        function updateComparison() {
+            if (properties.length < 2) {
+                document.getElementById('comparisonSection').style.display = 'none';
+                return;
+            }
+            
+            document.getElementById('comparisonSection').style.display = 'block';
+            
+            // Find best values
+            const lowestPriceSqm = Math.min(...properties.map(p => p.priceSqm));
+            const lowestTotal = Math.min(...properties.map(p => p.totalPrice));
+            const largestSize = Math.max(...properties.map(p => p.size));
+            
+            // Build comparison table
+            const tbody = document.getElementById('comparisonBody');
+            tbody.innerHTML = properties.map(prop => `
+                <tr>
+                    <td><strong>${prop.name}</strong></td>
+                    <td>${prop.location}</td>
+                    <td class="${prop.size === largestSize ? 'winner' : ''}">${prop.size} sqm</td>
+                    <td class="${prop.priceSqm === lowestPriceSqm ? 'winner' : ''}">${formatPeso(prop.priceSqm)}</td>
+                    <td class="${prop.totalPrice === lowestTotal ? 'winner' : ''}">${formatPeso(prop.totalPrice)}</td>
+                </tr>
+            `).join('');
+            
+            // Generate recommendation
+            const bestValue = properties.reduce((best, current) => {
+                const currentValueScore = (current.size / current.totalPrice) * 1000000;
+                const bestValueScore = (best.size / best.totalPrice) * 1000000;
+                return currentValueScore > bestValueScore ? current : best;
+            });
+            
+            document.getElementById('recommendation').innerHTML = `
+                <div class="card" style="background: linear-gradient(135deg, #d4edda, #c3e6cb); border-left-color: #28a745;">
+                    <h3><span class="card-icon" style="background: #28a745;">⭐</span>Best Value Recommendation</h3>
+                    <p><strong>${bestValue.name}</strong> offers the best value at ${formatPeso(bestValue.priceSqm)}/sqm with ${bestValue.size} sqm total area.</p>
+                    <p style="font-size: 0.7rem; margin-top: 2%; opacity: 0.8;">This is based on price per sqm and lot size. Consider other factors like location, amenities, and future growth potential.</p>
+                </div>
+            `;
+        }
+
+        // Checklist functionality
+        function toggleCheck(element) {
+            element.classList.toggle('checked');
+            
+            // Save checklist state to memory
+            saveChecklistState();
+        }
+
+        function resetChecklist() {
+            const checkboxes = document.querySelectorAll('.checkbox');
+            checkboxes.forEach(checkbox => checkbox.classList.remove('checked'));
+            
+            // Clear saved state
+            checklistState = {};
+        }
+
+        // In-memory checklist state
+        let checklistState = {};
+
+        function saveChecklistState() {
+            const checkboxes = document.querySelectorAll('.checkbox');
+            checklistState = {};
+            
+            checkboxes.forEach((checkbox, index) => {
+                checklistState[index] = checkbox.classList.contains('checked');
+            });
+        }
+
+        // Initialize the app
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Philippine Lot Buying Guide 2026 loaded successfully');
+            
+            // Calculate initial costs
+            calculateCosts();
+            
+            // Calculate initial loans
+            calculateLoans();
+            
+            // Initialize documents
+            initializeDocuments();
+            
+            // Initialize timeline
+            initializeTimeline();
+            
+            // Initialize glossary
+            initializeGlossary();
+            
+            // Initialize development costs
+            calculateDevelopmentCosts();
+            
+            // Initialize location scorer
+            updateLocationScore();
+            
+            // Render initial empty properties list
+            renderProperties();
+            
+            // Add smooth scrolling for better mobile experience
+            document.querySelectorAll('.nav-tab').forEach(tab => {
+                tab.addEventListener('click', function() {
+                    window.scrollTo({top: 0, behavior: 'smooth'});
+                });
+            });
+        });
+
+        // Prevent zoom on double tap for better mobile UX
+        let lastTouchEnd = 0;
+        document.addEventListener('touchend', function(event) {
+            const now = (new Date()).getTime();
+            if (now - lastTouchEnd <= 300) {
+                event.preventDefault();
+            }
+            lastTouchEnd = now;
+        }, false);
+    </script>
+</body>
+</html>
